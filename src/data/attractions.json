@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Pyramids of Giza",
+    "lat": 29.9792,
+    "lng": 31.1342,
+    "history": "The Giza Pyramids, built for Pharaohs Khufu, Khafre, and Menkaure, are the only surviving Ancient Wonder. Constructed c. 2580–2560 BC, the Great Pyramid was the tallest man-made structure for 3,800 years. The site also includes the Great Sphinx.",
+    "image": "https://images.unsplash.com/photo-1628503218283-6ddeac69dfea?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0"
+  },
+  {
+    "id": 2,
+    "name": "Luxor Temple",
+    "lat": 25.7000,
+    "lng": 32.6398,
+    "history": "Constructed approx. 1400 BCE. The temple was built by Amenhotep III, completed by Tutankhamun and Horemheb and added to by Rameses II. It is located on the east bank of the Nile River in the city today known as Luxor.",
+    "image": "https://images.unsplash.com/photo-1596130535979-eedea4278d29?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0"
+  },
+  {
+    "id": 3,
+    "name": "Valley of the Kings",
+    "lat": 25.7402,
+    "lng": 32.6014,
+    "history": "A valley in Egypt where, for a period of nearly 500 years from the 16th to 11th century BC, rock cut tombs were excavated for the pharaohs and powerful nobles of the New Kingdom.",
+    "image": "https://images.unsplash.com/photo-1632944398987-494eebe663be?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0"
+  },
+  {
+    "id": 4,
+    "name": "Abu Simbel",
+    "lat": 22.3372,
+    "lng": 31.6258,
+    "history": "Two massive rock-cut temples in the village of Abu Simbel, Aswan Governorate, Upper Egypt, near the border with Sudan. They are situated on the western bank of Lake Nasser. The twin temples were originally carved out of the mountainside in the 13th century BC, during the 19th Dynasty reign of the Pharaoh Ramesses II.",
+    "image": "https://images.unsplash.com/photo-1633163893862-4cdc62de7d82?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0"
+  },
+  {
+    "id": 5,
+    "name": "Egyptian Museum",
+    "lat": 30.0478,
+    "lng": 31.2336,
+    "history": "The Museum of Egyptian Antiquities, known commonly as the Egyptian Museum or Museum of Cairo, is home to an extensive collection of ancient Egyptian antiquities. It has 120,000 items, with a representative amount on display and the remainder in storerooms.",
+    "image": "https://images.unsplash.com/photo-1707068226685-27a15039f19b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0"
+  }
+]
